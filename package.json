@@ -1,6 +1,6 @@
 {
   "name": "@dreagonmon/vault-manager",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Encrypted credential vault for DeepSeek Harness: secrets and master password are typed only in a user popup, commands run with {{placeholder}} substitution after approval, output is redacted — nothing secret reaches the agent context.",
   "license": "MIT",
   "author": "Dreagonmon",

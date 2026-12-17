@@ -46,7 +46,11 @@ context. This plugin keeps the whole secret lifecycle out of the conversation:
   `curl -d {{token}} https://untrusted.example` is visible, in placeholder form, before
   the password unlocks it.
 - **Channel**: the popup talks to the Host over a local `/vault-api` HTTP route on the
-  Harness web origin; requests carrying a foreign `Origin` header are refused.
+  Harness web origin; requests carrying a foreign `Origin` header are refused. Since
+  DSH 0.2.2-rc.2 the web server requires a valid DSH session credential on every
+  registered route by default — browser requests carry it automatically as the page
+  cookie, and non-browser callers must authenticate before the handler's own origin
+  check runs.
 
 ### Known limitations
 
